@@ -6,11 +6,11 @@
 
 | Ô | Nội dung |
 |---|---|
-| 1. Kết luận | Đề xuất cho bạn học AI hỏi ngược một câu ở cuối video, thử với một lớp AI20K từ 14/12/2026, mục tiêu ≥ 15% người học trả lời (hiện 6,9%). Ngày 12/02/2027 quyết định lên Mức 1 hay dừng. |
-| 2. Ba việc chính | Bây giờ: hỏi ngược ở lớp thử (Mức 0 lên Mức 1), sửa Snoop từ chối nhầm, xây bộ đề 200 ca. Tiếp theo: Mức 2 cho mọi lớp, A/B 4 tuần, quyết định ngày 13/05/2027. Sau này: chọn câu hỏi theo chỗ từng người hay sai, chỉ làm khi qua cổng. |
-| 3. Cần gì | 2 coach, mỗi người khoảng 1 giờ duyệt mỗi ngày trong 3 tháng; mua công cụ ghi nhật ký từng lượt AI; lời giảng của lớp thử; pháp chế ký phân loại rủi ro trước 28/01/2027; giảng viên học liệu duyệt tiêu chí chấm nhận xét. |
-| 4. Rủi ro lớn nhất | AI nhận xét sai kiến thức và người học tin theo. Kiểm sớm: hai người chấm 300 ca trước khi lên Mức 1, phải 0 lỗi sai kiến thức; người học có nút báo "nhận xét này sai". |
-| 5. Khi nào xem lại | 13/01/2027: việc chuẩn bị xong chưa. 12/02/2027: qua cổng Mức 1 hay dừng. 14/03/2027: đi tiếp, sửa hay dừng. Có mô hình mới: chạy lại bộ đề 200 ca trước khi đổi. |
+| 1. Kết luận | Đề xuất cho trợ lý hoàn phí xử lý yêu cầu nội địa và hàng nặng, giảm dần người xem lại. Nếu pilot 20 + 20 nhân viên cho tỷ lệ đóng trong 24 giờ, không mở lại, cao hơn đối chứng ≥ 6 điểm thì lên Mức 1. Quyết định ngày 05/01/2027. |
+| 2. Ba việc chính | Bây giờ: pilot nội địa và hàng nặng, chống hoàn trùng, kiểm mẫu bảng giá, bộ đề 300 ca. Tiếp theo: Mức 2 cho 40 nhân viên, 12 depot, quyết định 06/05/2027. Sau này: yêu cầu quốc tế, chỉ khi mô hình mới đạt ≥ 80% trên bộ đề. |
+| 3. Cần gì | 20 nhân viên dùng trợ lý và 20 nhân viên đối chứng; kế toán kiểm 100 đơn mỗi tuần; kỹ sư xong khoá chống trùng trước 06/01/2027; pháp chế ký phân loại rủi ro trước 21/01/2027; chi phí cố định 40 triệu đồng mỗi tháng. |
+| 4. Rủi ro lớn nhất | Nhân viên không bớt xem lại được, trợ lý tốn gần bằng nhân viên tự làm (xem lại 100% là 0,98×). Kiểm sớm: đo phút xem lại thật từ tuần đầu; trên 8.000 đồng mỗi việc hai tuần liền thì thu hẹp về nội địa. |
+| 5. Khi nào xem lại | 05/01/2027: Go, sửa hay dừng pilot. 05/02/2027: giảm xem lại thêm một bậc chưa. 07/03/2027: sang Mức 2 hay sửa. Có mô hình mới: chạy lại bộ đề 300 ca trước khi đổi. |
 
 ## B · Slide
 
@@ -20,5 +20,5 @@
 
 | Câu hỏi | Câu trả lời của tôi |
 |---|---|
-| Bao giờ xong? | Ngày 28/01/2027 lớp thử dùng được bản Mức 0; ngày 12/02/2027 bản sửa từ chối nhầm chạy cho mọi người học. Mở cho mọi lớp thì em chưa hứa ngày giao: ngày 13/05/2027 có quyết định, sau 4 tuần A/B. Câu hỏi theo từng người chỉ làm khi qua cổng Mức 3, chưa có ngày. |
-| Nếu sai thì sao? | Ngày 12/02/2027, nếu dưới 10% người học lớp thử trả lời hoặc coach phải sửa trên 30% nhận xét, em dừng và đổi sang hỏi giữa video. Mức lỗ tối đa là công 2 coach trong 2 tháng, ước lượng 2 × 1 giờ × 60 ngày × 120.000 đồng = 14,4 triệu đồng; tiền mô hình không đáng kể. |
+| Bao giờ xong? | Ngày 06/01/2027 xong chống hoàn trùng và bộ đề 300 ca; 21/01/2027 xong phân loại rủi ro; 05/02/2027 xong kiểm mẫu bảng giá và mẫu tin ghi cách tính. Mức 2 cho cả 12 depot thì em chưa hứa ngày giao: ngày 06/05/2027 có quyết định. Yêu cầu quốc tế chỉ làm khi mô hình mới đạt ≥ 80% trên bộ đề, chưa có ngày. |
+| Nếu sai thì sao? | Nếu trong 3 ngày liên tiếp nhóm trợ lý bị mở lại nhiều hơn đối chứng ≥ 2 điểm, hoặc có 1 ca hoàn trùng, Giám đốc vận hành tắt trợ lý trong 30 phút, khách quay về luồng nhân viên. Chi phí trên 8.000 đồng mỗi việc hai tuần liền thì thu hẹp về nội địa. Lỗ tối đa khoảng 40 triệu đồng chi phí cố định của tháng pilot, vì ở Mức 0 mỗi yêu cầu tốn gần bằng nhân viên tự làm. |

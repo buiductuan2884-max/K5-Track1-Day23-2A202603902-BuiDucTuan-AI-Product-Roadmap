@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 - Họ và tên: Bùi Đức Tuấn
 - Mã học viên: 2A202603902
 - Lớp: K5 · L3B
-- Nhóm: Wii
-- Thành viên nhóm: Bùi Đức Tuấn; Bùi Gia Huy; Đinh Trần Nguyên
-- Repo làm chung của nhóm: https://github.com/buiductuan2884-max/K5-Track1-Day23-2A202603902-BuiDucTuan-AI-Product-Roadmap
-- Sản phẩm AI của nhóm: Preclass, app học trước và ôn bài cho học viên AI20K, có video bài giảng, trợ giảng AI Snoop, bạn học AI và Sổ hiểu bài.
+- Nhóm: làm một mình
+- Thành viên nhóm: Bùi Đức Tuấn
+- Repo làm chung của nhóm: làm một mình
+- Sản phẩm AI của nhóm: trợ lý hoàn phí của LogiX-VN (bài Lab Day13): đọc yêu cầu hoàn phí của khách, tra đơn và bảng giá, đề xuất số tiền hoàn và soạn tin trả lời cho nhân viên CSKH duyệt.
 
 | Nhiệm vụ | File |
 |---|---|
