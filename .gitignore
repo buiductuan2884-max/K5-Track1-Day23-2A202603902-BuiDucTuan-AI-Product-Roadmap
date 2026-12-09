@@ -3,3 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 .env.*
+
+# File nội bộ của nhóm, không nộp
+VIEC_CAN_LAM.md

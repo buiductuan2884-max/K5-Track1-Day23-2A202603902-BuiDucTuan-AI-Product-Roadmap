@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Bùi Đức Tuấn
+- Mã học viên: 2A202603902
+- Lớp: K5 · L3B
+- Nhóm: Wii
+- Thành viên nhóm: Bùi Đức Tuấn; Bùi Gia Huy; Đinh Trần Nguyên
+- Repo làm chung của nhóm: https://github.com/buiductuan2884-max/K5-Track1-Day23-2A202603902-BuiDucTuan-AI-Product-Roadmap
+- Sản phẩm AI của nhóm: Preclass, app học trước và ôn bài cho học viên AI20K, có video bài giảng, trợ giảng AI Snoop, bạn học AI và Sổ hiểu bài.
 
 | Nhiệm vụ | File |
 |---|---|
